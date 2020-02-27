@@ -7,7 +7,6 @@ Authorizing every API call made by the user
 ## Responsibilities
 
 - Register a new user (email, password). 
-  Data consistency check (i.e. email already taken)
 
 - Authenticate a user by login credentials and provide an authorization token (JWT)
 
